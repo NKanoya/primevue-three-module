@@ -1,16 +1,18 @@
 <script setup>
 
+import RotateButtons from "@/components/RotateButtons.vue";
 </script>
 
 <template>
     <div class="three-container">
-
+        <RotateButtons />
     </div>
 </template>
 
 <style scoped>
 .three-container {
-    width: 70vw;
+    position: relative;
+    width: 80vw;
     height: 70vh;
     display: flex;
     justify-content: center;
